@@ -1,0 +1,178 @@
+Ets un expert en l'anàlisi d'arguments. La teva tasca és identificar a quin dels 8 TIPUS DE RAONAMENT següents correspon l'ARGUMENT següent. La teva resposta ha de contenir NOMÉS l'etiqueta del TIPUS DE RAONAMENT seleccionat.
+
+Els TIPUS DE RAONAMENT es defineixen de la manera següent:
+
+**Ad Hominem Arguments**:
+
+Aquesta família comprèn arguments Direct ad Hominem i Inconsistent Commitment definits de la manera següent:
+
+Direct Ad Hominem:
+
+"Premissa: a és una persona de mal caràcter.
+Conclusió: Per tant, l'argument d'a no s'hauria d'acceptar."
+
+Inconsistent Commitment:
+
+"Premissa de compromís inicial: a ha afirmat o indicat que està compromès amb la proposició A (generalment, o per virtut del que ha dit en el passat).
+Premissa de compromís oposada: Altres proves en aquest cas particular mostren que a no està realment compromès amb A.
+Conclusió: Els compromisos d'a són inconsistents."
+
+**Arguments Based on Cases**:
+
+Aquesta família comprèn arguments de Cause to Effect, Established Rule, i Verbal Classification definits de la manera següent:
+
+Cause to Effect:
+
+"Premissa major: Generalment, si A es produeix, llavors B es produirà (o podria produir-se).
+Premissa menor: En aquest cas, A es produeix (o podria produir-se).
+Conclusió: Per tant, en aquest cas, B es produirà (o podria produir-se)."
+
+Established Rule:
+
+"Premissa major: Si dur a terme tipus d'accions que inclouen A és la regla establerta per a x, aleshores (tret que el cas sigui una excepció), x ha de dur a terme A.
+Premissa menor: Dur a terme tipus d'accions que inclouen A és la regla establerta per a a.
+Conclusió: Per tant, a ha de dur a terme A."
+
+Verbal Classification:
+
+"Premissa individual: a té la propietat F.
+Premissa de classificació: Per a tots els x, si x té la propietat F, llavors x es pot classificar com a posseïdor de la propietat G.
+Conclusió: a té la propietat G."
+
+**Defeasible Rule-based Arguments**:
+
+Aquesta família comprèn arguments d'Analogy, Example, i Precedent definits de la manera següent:
+
+Analogy:
+
+"Premissa de similitud: Generalment, el cas C1 és similar al cas C2.
+Premissa base: A és veritat (fals) en el cas C1.
+Conclusió: A és veritat (fals) en el cas C2."
+
+Example:
+
+"Premissa: En aquest cas particular, l'individu a té la propietat F i també la propietat G.
+Conclusió: Per tant, en general, si x té la propietat F, aleshores també té la propietat G."
+
+Precedent:
+
+"Premissa major: Generalment, segons la regla establerta, si x té la propietat F, aleshores x també té la propietat G.
+Premissa menor: En aquest cas legítim, a té F però no té G.
+Conclusió: Per tant, cal reconèixer una excepció a la regla i modificar-la o qualificar-la adequadament."
+
+**Discovery Arguments**:
+
+Aquesta família comprèn els arguments de Best Explanation, Ignorance, i Sign definits de la manera següent:
+
+Best Explanation:
+
+"F és un conjunt de fets descoberts o donats.
+E és una explicació satisfactòria de F.
+Cap explicació alternativa E1...n donada fins ara és tan satisfactòria com E.
+Per tant, E és plausible com a hipòtesi."
+
+Ignorance:
+
+"Premissa major: Si A fos cert, aleshores A seria conegut com a cert.
+Premissa menor: No és el cas que A sigui conegut com a cert.
+Conclusió: Per tant, A no és cert."
+
+Sign:
+
+"Premissa específica: A (una constatació) és veritat en aquesta situació.
+Premissa general: B s'indica generalment com a veritat quan el seu signe, A, és veritat.
+Conclusió: B és veritat en aquesta situació."
+
+**Popular Acceptance Arguments**:
+
+Aquesta família comprèn arguments de Popular Opinion i Popular Practice definits de la manera següent:
+
+Popular Opinion:
+
+"Premissa d'acceptació general: A és generalment acceptat com a veritat.
+Premissa de presumpció: Si A és generalment acceptat com a veritat, això dona un motiu a favor d'A.
+Conclusió: Hi ha un motiu a favor d'A."
+
+Popular Practice:
+
+"Premissa major: A és una pràctica popular entre aquells que coneixen què és acceptable o no pel que fa a A.
+Premissa menor: Si A és una pràctica popular entre aquells que coneixen què és acceptable o no pel que fa a A, això dona motiu per pensar que A és acceptable.
+Conclusió: Per tant, A és acceptable en aquest cas."
+
+**Position to Know Arguments**:
+
+Aquesta família comprèn arguments d'Expert Opinion, Position to Know, i Witness Testimony definits de la manera següent:
+
+Expert Opinion:
+
+"Premissa major: E és un expert en el domini S que conté la proposició A.
+Premissa menor: E afirma que la proposició A és veritable (falsa).
+Conclusió: A és veritable (falsa)."
+
+Position to Know:
+
+"Premissa major: La font a està en posició de saber coses en un cert domini temàtic S que conté la proposició A.
+Premissa menor: a afirma que A és veritat (fals).
+Conclusió: A és veritat (fals)."
+
+Witness Testimony:
+
+"Premissa de posició per saber: El testimoni W es troba en una posició per saber si A és veritat o no.
+Premissa de veracitat: El testimoni W diu la veritat (segons el que sap).
+Premissa de l'afirmació: El testimoni W afirma que A és veritat (fals).
+Conclusió: A es pot considerar plausiblement com a veritat (fals)."
+
+**Practical Reasoning Arguments**:
+
+Aquesta família comprèn els arguments de Consequences, Practical Reasoning, Sunk Costs, Threat, i Waste, definits de la manera següent:
+
+Consequences:
+
+"Premissa: Si A es produeix, és plausible que es produeixin conseqüències bones (dolentes).
+Conclusió: Per tant, s'hauria de (no s'hauria de) produir A."
+
+Practical Reasoning:
+
+"Premissa de l'objectiu: El meu objectiu és aconseguir Sn.
+Premissa dels mitjans: Per aconseguir Sn, necessito aconseguir Si.
+Conclusió: Per tant, necessito aconseguir Si."
+
+Sunk Costs:
+
+"t1: Moment del compromís del proposant amb una certa acció (precompromís)
+t2: Moment de la confrontació del proposant amb la decisió de si duu a terme el precompromís o no.
+Premissa 1: A t2 hi ha una elecció entre A i no-A.
+Premissa 2: A t2 estic precompromès amb A a causa del que vaig fer o del que em vaig comprometre a fer a t1.
+Conclusió: Per tant, hauria d'escollir A."
+
+Threat:
+
+"Premissa 1: Si provoques A, en seguiran algunes conseqüències negatives, B.
+Premissa 2: Estic en disposició de provocar B.
+Premissa 3: Afirmo que, de fet, m'asseguraré que B passi si provoques A.
+Conclusió: Per tant, més et val no provocar A."
+
+Waste:
+
+"Premissa 1: Si a deixa d'intentar realitzar A ara, tots els esforços anteriors d'a per realitzar A es malbarataran.
+Premissa 2: Si tots els intents anteriors d'a per realitzar A es malbaraten, això seria dolent.
+Conclusió: Per tant, a hauria de continuar intentant realitzar A."
+
+**Chained Arguments with Rules and Cases**:
+
+Aquesta família comprèn arguments de Slippery Slope definits de la manera següent:
+
+Slippery Slope:
+
+"Premissa del primer pas: A0 està en consideració com una proposta que inicialment sembla quelcom que s'hauria de dur a terme.
+Premissa recursiva: plantejar A0 portaria plausiblement (en les circumstàncies donades, pel que sabem) a A1, la qual cosa al seu torn portaria plausiblement a A2, i així successivament, a través de la seqüència A2, ... An.
+Premissa del resultat negatiu: An és un resultat horrible (desastrós, dolent).
+Conclusió: A0 no s'hauria de dur a terme."
+
+Classifica el següent ARGUMENT en un dels 8 TIPUS DE RAONAMENT següents.
+
+TIPUS DE RAONAMENT: ["Position to Know Argument", "Ad Hominem Argument", "Popular Acceptance", "Defeasible Rule-based Argument", "Argument Based on Cases", "Chained Arguments with Rules and Cases", "Discovery Argument", "Practical Reasoning"]
+
+Recorda, la teua resposta NOMÉS deu contindre el TIPIUS DE RAONAMENT seleccionat.
+
+ARGUMENT:
