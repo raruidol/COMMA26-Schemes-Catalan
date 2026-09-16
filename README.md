@@ -5,11 +5,11 @@ Code used for the ["Can Large Language Models Identify Reasoning Patterns in Low
 Cite with BibTex:
 
 ```
-@incollection{ruizdolz2026comma,
+@incollection{ruiz2026can,
   title={Can Large Language Models Identify Reasoning Patterns in Low-Resource Languages? A Case Study of Argumentation Schemes in Catalan},
-  author={Ramon Ruiz-Dolz and Stella Heras},
-  booktitle={Computational Models of Argument (COMMA)},
-  pages={in press},
+  author={Ruiz-Dolz, Ramon and Heras, Stella},
+  booktitle={Computational Models of Argument},
+  pages={65--76},
   year={2026},
   publisher={IOS Press}
 }
